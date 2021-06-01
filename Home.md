@@ -5,3 +5,5 @@ Welcome to the Docker wiki!
 
 how do we establish communication between the containers running in the VMs
 How do containers communicate between each other.
+
+https://kb.novaordis.com/index.php/Docker_Networking_Concepts
